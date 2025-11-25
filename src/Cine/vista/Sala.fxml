@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="cine.controllers.SalaController" prefWidth="600" prefHeight="400">
+    <top>
+        <HBox spacing="10">
+            <Label text="Salas: "/>
+            <ComboBox fx:id="cbSalas" onAction="#onSalaSelected"/>
+            <Label fx:id="lblPelicula"/>
+            <Label fx:id="lblCliente" />
+        </HBox>
+    </top>
+    <center>
+        <ScrollPane fx:id="spButacas" fitToWidth="true" fitToHeight="true" pannable="true">
+            <content>
+                <StackPane alignment="CENTER">
+                    <children>
+                        <GridPane fx:id="gpButacas" alignment="CENTER" hgap="10" vgap="10"/>
+                    </children>
+                </StackPane>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox spacing="10">
+            <Label fx:id="lblStatus"/>
+            <Button text="Guardar y Salir" onAction="#handleGuardarSalir"/>
+        </HBox>
+    </bottom>
+</BorderPane>

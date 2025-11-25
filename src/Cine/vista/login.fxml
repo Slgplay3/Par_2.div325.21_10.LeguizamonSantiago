@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="cine.controllers.LoginController" prefWidth="600" prefHeight="400">
+    <children>
+        <VBox spacing="10" alignment="CENTER" layoutX="100" layoutY="70" prefWidth="400">
+            <Label text="Login / Registro" />
+            <TextField fx:id="tfNombre" promptText="Nombre (registro)"/>
+            <TextField fx:id="tfEmail" promptText="Email"/>
+            <PasswordField fx:id="pfPassword" promptText="Contraseña"/>
+            <HBox spacing="10">
+                <Button text="Iniciar sesión" onAction="#handleLogin"/>
+                <Button text="Registrar" onAction="#handleRegister"/>
+            </HBox>
+            <Label fx:id="lblMsg" textFill="red"/>
+        </VBox>
+    </children>
+</AnchorPane>
